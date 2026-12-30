@@ -4,7 +4,7 @@ Beschreibung
 
 ## Aktuelle Übersicht der .py - Dateien
 
-- ____init____,py
+- __init__.py
 - main.py
 - xyz.py
 
